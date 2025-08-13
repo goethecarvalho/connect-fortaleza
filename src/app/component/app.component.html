@@ -1,0 +1,60 @@
+<section class="hero" data-aos="fade-up">
+  <div class="hero-content">
+    <h1>Energia Solar Inteligente</h1>
+    <p>Transforme o sol em economia e sustentabilidade para sua casa ou empresa.</p>
+    <button (click)="enviarWhatsApp()">Solicitar Orçamento</button>
+  </div>
+</section>
+
+<section class="sobre" data-aos="fade-right">
+  <h2>Quem Somos</h2>
+  <p>A Connect Energia Solar oferece soluções personalizadas em geração de energia limpa, com tecnologia de ponta e atendimento especializado.</p>
+</section>
+
+<section class="servicos" data-aos="fade-left">
+  <h2>Nossos Serviços</h2>
+  <div class="cards">
+    <div class="card" data-aos="zoom-in">
+      <i class="fas fa-solar-panel"></i>
+      <h3>Projeto Solar</h3>
+      <p>Planejamento personalizado para máxima eficiência energética.</p>
+    </div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="100">
+      <i class="fas fa-tools"></i>
+      <h3>Instalação</h3>
+      <p>Equipe técnica qualificada para execução com segurança e qualidade.</p>
+    </div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="200">
+      <i class="fas fa-wrench"></i>
+      <h3>Manutenção</h3>
+      <p>Serviços de manutenção preventiva e corretiva para seu sistema solar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="beneficios" data-aos="fade-up">
+  <h2>Por que investir em energia solar?</h2>
+  <ul>
+    <li><i class="fas fa-money-bill-wave"></i> Economia de até 95% na conta de luz</li>
+    <li><i class="fas fa-leaf"></i> Energia limpa e renovável</li>
+    <li><i class="fas fa-home"></i> Valorização do seu imóvel</li>
+  </ul>
+</section>
+
+<section class="contato" data-aos="fade-up">
+  <h2>Fale Conosco</h2>
+  <form (ngSubmit)="enviarWhatsApp()">
+    <input type="text" [(ngModel)]="nome" name="nome" placeholder="Seu nome" required>
+    <input type="email" [(ngModel)]="email" name="email" placeholder="Seu e-mail" required>
+    <textarea [(ngModel)]="mensagem" name="mensagem" placeholder="Mensagem" required></textarea>
+    <button type="submit">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<a [href]="whatsappUrl" class="whatsapp-float" target="_blank" aria-label="Conversar no WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<footer data-aos="fade-up">
+  <p>© 2025 Connect Energia Solar - Todos os direitos reservados.</p>
+</footer>
